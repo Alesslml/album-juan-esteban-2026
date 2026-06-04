@@ -65,7 +65,7 @@ export function AlbumLayout() {
           </div>
           <div className="flex-1">
             <h1 className="text-base font-bold leading-tight">
-              Album de Winonita · Panini · FIFA World Cup 2026
+              Album de Juan Esteban · Panini · FIFA World Cup 2026
             </h1>
             <p className="text-xs text-muted-foreground">
               Control completo de tu álbum
